@@ -88,6 +88,12 @@ recording the maintainer run-through. Courses ship EN+ZH in the same change;
 and security reports. Community courses are a **planned but not yet
 approved** track — see `docs/repo-plan-0.1.x.md` before proposing one.
 
+## Pages
+
+- [External course candidates](External-Course-Candidates) — evaluated
+  open courses for a supervision layer, tracked on the
+  [candidates board](https://github.com/orgs/flypythoncom/projects/1).
+
 ## Canonical documents
 
 | Document | Purpose |
